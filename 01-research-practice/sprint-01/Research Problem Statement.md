@@ -1,4 +1,9 @@
-# Research Problem Statement
+# Research Problem Statement — Sprint 1
+
+**Студент:** Іваненко Олексій Володимирович 
+**Група:** ШІМ-21
+**Науковий керівник:** Мороз Олег Васильович 
+**Дата:** 04.12.2026
 
 ## 1. Research Topic
 
